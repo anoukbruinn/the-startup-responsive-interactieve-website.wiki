@@ -20,6 +20,9 @@ Voor het bouwen heb ik schetsen in figma. Ik heb hier schetsen van homepage en d
 <img width="1183" alt="Schermafbeelding 2023-01-10 om 16 22 07" src="https://user-images.githubusercontent.com/112856687/211591013-3b11bb00-2009-4917-8bb2-8f06b0e6a63c.png">
 
 Bij de schetsen staan rode bolletjes met een D, dit zijn aanmerkingen die Dwayne heeft gemaakt. 
+
+***
+
 # Bouwen🛠
 # Integreren
 # Testen🔥
