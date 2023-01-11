@@ -2,7 +2,7 @@
 ***
 
 # Analyseren👀
-### Briefing bij bikkelhart 
+### 🦋 Briefing bij bikkelhart 
 Wij zijn op 9 januari bij het bedrijf bikkelhart op bezoek geweest. Hier hebben wij een briefing gehouden met Dwayne. Aan de hand van de aantekeningen die ik heb gemaakt bij dit gesprek heb ik een debriefing gemaakt. 
 
 Bikkelhart is een digitaal bureau wat zich specialiseert in ontwerp en optimaliseren (Vooral UX en UI) van online verkoop. Het bureau handelt vanuit hun hart, leveren online succes door feitelijke theorie in te zetten en alles op alles willen zetten voor een goed resultaat. Met als Missie Samen winnen met de klanten en echte werkervaring in te zetten tijdens het ontwerpen en optimaliseren en de beste service binnen Nederland te leveren.
