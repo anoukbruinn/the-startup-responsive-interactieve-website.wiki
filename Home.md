@@ -20,9 +20,18 @@ Het bedrijf waarvoor wij een website gaan bouwen is vilans.
 
 Voor het bouwen heb ik schetsen in figma. Ik heb hier schetsen van homepage en daarvan een mobile version en een desktop version.
 
+### 🦋 Figma schetsen
 <img width="1183" alt="Schermafbeelding 2023-01-10 om 16 22 07" src="https://user-images.githubusercontent.com/112856687/211591013-3b11bb00-2009-4917-8bb2-8f06b0e6a63c.png">
 
 Bij de schetsen staan rode bolletjes met een D, dit zijn aanmerkingen die Dwayne heeft gemaakt. 
+
+### 🦋 Breakdown schetsen
+
+![A28CF25C-60D6-47EB-9ABF-7E0980CAF431_1_105_c](https://user-images.githubusercontent.com/112856687/211822449-622134c3-19ca-4b4a-bb55-b3a62ffaede6.jpeg) 
+
+![5BB1EE21-E00C-47A8-BA51-D685FB6F5A1D_1_105_c](https://user-images.githubusercontent.com/112856687/211822544-6108c6cd-d280-4e2f-a171-de6cc1327e9d.jpeg)
+
+
 
 ***
 
