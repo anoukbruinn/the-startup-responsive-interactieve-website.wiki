@@ -39,5 +39,9 @@ Bij de schetsen staan rode bolletjes met een D, dit zijn aanmerkingen die Dwayne
 ***
 
 # Bouwen🛠
+
+Het bouwen doe ik in Visual studio, ik gebruik Html en CSS. Als ik er op kom om voor sommige dingen Javascript te gebruiken dan gebruik ik ook nog javascript. De code is ook te vinden in mijn Github. 
 # Integreren
 # Testen🔥
+
+Testen heb ik tussendoor gedaan 
