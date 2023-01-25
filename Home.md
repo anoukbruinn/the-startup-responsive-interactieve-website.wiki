@@ -34,6 +34,9 @@ Bij de schetsen staan rode bolletjes met een D, dit zijn aanmerkingen die Dwayne
 
 ![5BB1EE21-E00C-47A8-BA51-D685FB6F5A1D_1_105_c](https://user-images.githubusercontent.com/112856687/211822544-6108c6cd-d280-4e2f-a171-de6cc1327e9d.jpeg)
 
+Naast deze schetsen heb ik zelf nog een schets gemaakt voor een ipad.
+
+<img width="599" alt="Schermafbeelding 2023-01-25 om 11 09 40" src="https://user-images.githubusercontent.com/112856687/214536117-52c5b0fb-6664-483d-9e82-28f5da67fbca.png">
 
 
 ***
